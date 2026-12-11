@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "generated": "2026-10-31T20:05:16Z",
+  "plugins": [
+    {
+      "id": "mirror",
+      "name": "AERA Mirror",
+      "version": "0.3.1",
+      "description": "Control AERA Recovery from a browser over Wi-Fi or USB.",
+      "manifest_url": "https://raw.githubusercontent.com/AERA-Plugins/mirror/a16590fd1a84433b0f4eee9986bf3d7eb08a7c23/plugin.json",
+      "signature_url": "https://raw.githubusercontent.com/AERA-Plugins/mirror/a16590fd1a84433b0f4eee9986bf3d7eb08a7c23/plugin.json.sig",
+      "package_url": "https://github.com/AERA-Plugins/mirror/releases/download/v0.3.1/AERA-Mirror-0.3.1.aerap",
+      "package_size": 57868,
+      "package_sha256": "540e8f5b6a284c3650ac73b9a12947ba1b5ec1467eb0599c3c61d30f9b7a4793",
+      "store": {
+        "category": "network",
+        "summary": "Remote control for AERA Recovery.",
+        "description": "Remote control for AERA Recovery.\n\nUse a browser over Wi-Fi or USB/ADB. USB launchers are available for Windows, Linux and macOS."
+      }
+    },
+    {
+      "id": "settings-backup",
+      "name": "AERA Settings Backup",
+      "version": "0.2.1",
+      "description": "Back up and restore AERA Recovery preferences.",
+      "manifest_url": "https://raw.githubusercontent.com/AERA-Plugins/settings-backup/b41339d12c6bc20308e03fa600061378fd0ca751/plugin.json",
+      "signature_url": "https://raw.githubusercontent.com/AERA-Plugins/settings-backup/b41339d12c6bc20308e03fa600061378fd0ca751/plugin.json.sig",
+      "package_url": "https://github.com/AERA-Plugins/settings-backup/releases/download/v0.2.1/AERA-Settings-Backup-0.2.1.aerap",
+      "package_size": 26904,
+      "package_sha256": "4b401ac2f1742e7fe5249041d5f776ff654048526262128a385bbaa79a60c2f3",
+      "store": {
+        "category": "backup",
+        "summary": "Back up AERA Recovery preferences.",
+        "description": "Back up AERA Recovery preferences.\n\nSave and restore recovery settings. This does not back up Android applications or their data."
+      }
+    },
+    {
+      "id": "browser",
+      "name": "AERA Browser",
+      "version": "1.5.6",
+      "description": "Full-height mobile WebKit browser with persistent cookies, configurable homepage and zoom, managed downloads, 120 Hz GPU compositing, video, and AERA speaker audio.",
+      "manifest_url": "https://raw.githubusercontent.com/AERA-Plugins/browser/918b376e81bf9db49fa060331e5d81b504a64710/plugin.json",
+      "signature_url": "https://raw.githubusercontent.com/AERA-Plugins/browser/918b376e81bf9db49fa060331e5d81b504a64710/plugin.json.sig",
+      "package_url": "https://github.com/AERA-Plugins/browser/releases/download/v1.5.6/AERA-Browser-1.5.6.aerap",
+      "package_size": 40970793,
+      "package_sha256": "0a9351be0596a386319b45fc0bf441842c4fcd827fea52bfaaa9f11aa2378877",
+      "store": {
+        "category": "network",
+        "summary": "Browse the web directly in recovery.",
+        "description": "Browse the web directly in recovery.\n\nWebKit browser with managed downloads, video playback and configurable homepage, zoom and cookies."
+      }
+    },
+    {
+      "id": "media",
+      "name": "AERA Media",
+      "version": "1.2.2",
+      "description": "Music and video player with rotation, timeline controls, and speaker audio.",
+      "manifest_url": "https://raw.githubusercontent.com/AERA-Plugins/media/9310095d97c05c49b31c1ca72d069d15888b5d35/plugin.json",
+      "signature_url": "https://raw.githubusercontent.com/AERA-Plugins/media/9310095d97c05c49b31c1ca72d069d15888b5d35/plugin.json.sig",
+      "package_url": "https://github.com/AERA-Plugins/media/releases/download/v1.2.2/AERA-Media-1.2.2.aerap",
+      "package_size": 7095085,
+      "package_sha256": "7b7f314077bca58580e9a4aaa14b06bc588cd6e22f3b3772a3cfdc0dca593e16",
+      "store": {
+        "category": "multimedia",
+        "summary": "Play local music and videos.",
+        "description": "Play local music and videos.\n\nBrowse media files with timeline controls, rotation and recovery speaker audio."
+      }
+    },
+    {
+      "id": "appvault",
+      "name": "AERA App Backup Vault",
+      "version": "1.1.1",
+      "description": "Encrypted per-app backups to internal or connected network storage.",
+      "manifest_url": "https://raw.githubusercontent.com/AERA-Plugins/app-backup-vault/d0f88de358eac8304bceb3db21b76f0e0e420e20/plugin.json",
+      "signature_url": "https://raw.githubusercontent.com/AERA-Plugins/app-backup-vault/d0f88de358eac8304bceb3db21b76f0e0e420e20/plugin.json.sig",
+      "package_url": "https://github.com/AERA-Plugins/app-backup-vault/releases/download/v1.1.1/AERA-App-Backup-Vault-1.1.1.aerap",
+      "package_size": 7626777,
+      "package_sha256": "27c0070342c563dbc9bfe0a469743f2a1c82e70b7d08f49a9953c01d5a30d893",
+      "store": {
+        "category": "backup",
+        "summary": "Encrypted backups for apps and app data.",
+        "description": "Encrypted backups for apps and app data.\n\nUse internal storage or mounted NAS storage. Supports decrypted Android users; restore targets the original user."
+      }
+    },
+    {
+      "id": "recorder",
+      "name": "AERA Recorder",
+      "version": "1.1.1",
+      "description": "Record AERA Recovery as MP4 using native controls and OpenH264.",
+      "manifest_url": "https://raw.githubusercontent.com/AERA-Plugins/recorder/46cba2651b6d73e1cd44aeb964634e2be3b112d0/plugin.json",
+      "signature_url": "https://raw.githubusercontent.com/AERA-Plugins/recorder/46cba2651b6d73e1cd44aeb964634e2be3b112d0/plugin.json.sig",
+      "package_url": "https://github.com/AERA-Plugins/recorder/releases/download/v1.1.1/AERA-Recorder-1.1.1.aerap",
+      "package_size": 4026402,
+      "package_sha256": "d95814000e537b14cc36fd9bd40f16efc48b1c63475840e9818d68bcd7e9f62a",
+      "store": {
+        "category": "multimedia",
+        "summary": "Record the AERA Recovery screen.",
+        "description": "Record the AERA Recovery screen.\n\nSave MP4 recordings to internal storage using AERA's native capture controls."
+      }
+    },
