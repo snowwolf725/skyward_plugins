@@ -9,7 +9,7 @@
       "category": "tools",
       "summary": "Skyward Plugin Example.",
       "screenshot": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/resources/Screenshot.png",
-      "manifest_url": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/resources/plugin.json",
+      "plugin_info_url": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/resources/plugin.json",
       "package_url": "https://github.com/snowwolf725/skyward_plugin_example/releases/download/v0.1.0/skyward-plugin-example-0.1.0.zip",
       "package_size": 252896,
       "package_sha256": "b0fa99b45ccdad44884b6c6d6d8fd25f2aeed8a4e4aac30e453a4c58b18853a3"
