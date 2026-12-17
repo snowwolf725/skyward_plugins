@@ -1,0 +1,10 @@
+[
+  {
+    "id": "example",
+    "manifest_url":"https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_network_test/manifest.json"
+  },
+  {
+    "id": "calculator",
+    "manifest_url":"https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_calculator/manifest.json"
+  }
+]
