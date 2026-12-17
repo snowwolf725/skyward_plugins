@@ -1,0 +1,50 @@
+name: Update catalog
+
+# 每天定时执行 build_catalog.py，用远端各插件的 manifest.json 重建 catalog.json。
+# GitHub Actions 的 schedule 一律使用 UTC 时间。
+# 需求为「凌晨 3 点」，按北京时间 (UTC+8) 换算 = UTC 前一天 19:00。
+# 若你实际想用 UTC 凌晨 3 点，把 cron 改成 '0 3 * * *' 即可。
+on:
+  schedule:
+    - cron: '0 19 * * *'
+  # 允许在 Actions 页面手动触发，方便立即验证。
+  workflow_dispatch:
+
+# 需要有写权限才能把更新后的 catalog.json 提交回仓库。
+permissions:
+  contents: write
+
+# 同一时间只允许一个本 workflow 实例运行，避免并发 push 冲突。
+concurrency:
+  group: update-catalog
+  cancel-in-progress: false
+
+jobs:
+  update-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build catalog.json
+        # 脚本只依赖标准库，无需安装第三方包。
+        # 直接生成到 catalog.json；无任何可用条目时脚本以非零码退出，
+        # 会在此步骤失败，避免用空目录覆盖正式 catalog。
+        run: python3 build_catalog.py --output catalog.json
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- catalog.json; then
+            echo "catalog.json unchanged, nothing to commit."
+            exit 0
+          fi
+          git add catalog.json
+          git commit -m "chore: update catalog.json [scheduled]"
+          git push
