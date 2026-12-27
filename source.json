@@ -6,5 +6,13 @@
   {
     "id": "calculator",
     "manifest_url":"https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_calculator/manifest.json"
+  },
+  {
+    "id": "image-browser",
+    "manifest_url":"https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_image_browser/manifest.json"
+  },
+  {
+    "id": "ksu-modules",
+    "manifest_url":"https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example-ksu-modules/manifest.json"
   }
 ]
