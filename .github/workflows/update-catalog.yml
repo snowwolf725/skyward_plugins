@@ -45,6 +45,14 @@ jobs:
             echo "catalog.json unchanged, nothing to commit."
             exit 0
           fi
+          # A one-line change is just the "generated" timestamp rolling
+          # over; committing that every day is noise, so skip it. In
+          # numstat terms one replaced line is 1 insertion + 1 deletion.
+          read -r added deleted _ <<<"$(git diff --numstat -- catalog.json)"
+          if [ "$added" -le 1 ] && [ "$deleted" -le 1 ]; then
+            echo "catalog.json changed by only one line (timestamp), not committing."
+            exit 0
+          fi
           git add catalog.json
           git commit -m "chore: update catalog.json [scheduled]"
           git push
