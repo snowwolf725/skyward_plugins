@@ -1,30 +1,54 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T22:39:41Z",
+  "generated": "2026-12-27T12:40:24Z",
   "plugins": [
     {
       "id": "example",
-      "name": "Skyward Plugin Example",
-      "version": "0.1.0",
+      "name": "Network Example",
+      "version": "0.2",
       "category": "tools",
-      "summary": "Skyward Plugin Example.",
-      "screenshot": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_network_test/resources/Screenshot.png",
+      "summary": "Network plug-in example",
+      "screenshot": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_network_test/preview.png",
       "plugin_info_url": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_network_test/resources/plugin.json",
-      "package_url": "https://github.com/snowwolf725/skyward_plugin_example/releases/download/v0.1.0/skyward-plugin-example-0.1.0.zip",
-      "package_size": 252896,
-      "package_sha256": "b0fa99b45ccdad44884b6c6d6d8fd25f2aeed8a4e4aac30e453a4c58b18853a3"
+      "package_url": "https://github.com/snowwolf725/skyward_plugin_example/releases/download/example_0.2/example_0.2.zip",
+      "package_size": 163358,
+      "package_sha256": "d674fccb316e44131aa08df077ad5e3ca0be4816fc00fa673f7459383dc45f1b"
     },
     {
       "id": "calculator",
-      "name": "Skyward Calculator",
-      "version": "0.1.2",
+      "name": "Calculator",
+      "version": "0.1.1",
       "category": "tools",
-      "summary": "A touch calculator with addition, subtraction, multiplication and division.",
-      "screenshot": "https://github.com/snowwolf725/skyward_plugin_example/blob/main/example_calculator/preview.png?raw=true",
+      "summary": "Add, subtract, multiply and divide",
+      "screenshot": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_calculator/preview.png",
       "plugin_info_url": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_calculator/resources/plugin.json",
-      "package_url": "https://github.com/snowwolf725/skyward_plugin_example/releases/download/v0.1.2/calculator.zip",
-      "package_size": 194386,
-      "package_sha256": "7debb0a896deb0ea1ac4d88bf358b624c7a7189e9bf41c4d18dfc4c82040b99f"
+      "package_url": "https://github.com/snowwolf725/skyward_plugin_example/releases/download/calculator_0.1.1/calculator_0.1.1.zip",
+      "package_size": 197942,
+      "package_sha256": "70577b5f1760bd3445e90b1bb1f826102540edf8a24e52cb1ca820bd5e29d993"
+    },
+    {
+      "id": "image-browser",
+      "name": "Image Browser",
+      "version": "0.1.0",
+      "category": "multimedia",
+      "summary": "Browse PNG and JPEG images",
+      "screenshot": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_image_browser/preview.png",
+      "plugin_info_url": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_image_browser/resources/plugin.json",
+      "package_url": "https://github.com/snowwolf725/skyward_plugin_example/releases/download/image-browser_0.1.0/image-browser_0.1.0.zip",
+      "package_size": 335445,
+      "package_sha256": "8ef74200aad1898d642263ec7bbd1136685d695d8a5e82c20d8e229cc5c62e0e"
+    },
+    {
+      "id": "ksu-modules",
+      "name": "KernelSU Modules",
+      "version": "0.1.0",
+      "category": "tools",
+      "summary": "Enable, disable, or remove KernelSU modules",
+      "screenshot": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example-ksu-modules/preview.png",
+      "plugin_info_url": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example-ksu-modules/resources/plugin.json",
+      "package_url": "https://github.com/snowwolf725/skyward_plugin_example/releases/download/ksu-modules_0.1.0/ksu-modules_0.1.0.zip",
+      "package_size": 178720,
+      "package_sha256": "c97645034d27d721b7f6ecf177c6169f5b54e2f76908bfca425de28b040415ab"
     }
   ]
 }
