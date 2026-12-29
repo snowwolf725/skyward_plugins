@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T12:40:24Z",
+  "generated": "2026-12-29T10:44:51Z",
   "plugins": [
     {
       "id": "example",
       "name": "Network Example",
-      "version": "0.2",
+      "version": "0.2.0",
       "category": "tools",
       "summary": "Network plug-in example",
       "screenshot": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_network_test/preview.png",
       "plugin_info_url": "https://raw.githubusercontent.com/snowwolf725/skyward_plugin_example/refs/heads/main/example_network_test/resources/plugin.json",
-      "package_url": "https://github.com/snowwolf725/skyward_plugin_example/releases/download/example_0.2/example_0.2.zip",
-      "package_size": 163358,
-      "package_sha256": "d674fccb316e44131aa08df077ad5e3ca0be4816fc00fa673f7459383dc45f1b"
+      "package_url": "https://github.com/snowwolf725/skyward_plugin_example/releases/download/example_0.2.0/example_0.2.0.zip",
+      "package_size": 163383,
+      "package_sha256": "b79de5e8f08a18649fc34754100d3ba39bdca305d69d3d795c3895ba226dbc47"
     },
     {
       "id": "calculator",
